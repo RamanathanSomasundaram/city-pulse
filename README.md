@@ -92,6 +92,10 @@ Create a .env file in the project root:
 
 You can view all screenshots of the app [here](https://github.com/RamanathanSomasundaram/city-pulse/tree/main/screenshots).
 
+## 📸 Demo
+
+Demo App Video [here](https://github.com/RamanathanSomasundaram/city-pulse/tree/main/demo).
+
 ### ⚠️ Known Issues
 
 - During signup/login, if you face Firebase token issues, clear app data or reinstall the app.

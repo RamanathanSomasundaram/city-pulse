@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "City Pulse",
+    "slug": "city-pulse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/splash-light.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-light.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "config": {
+        "googleMapsApiKey": "AIzaSyBfWnTG6s1924axL0KMtcu_VVH-Nqw4YbI"
+      },
+      "bundleIdentifier": "com.adcb.citypulse"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/splash-light.png",
+        "backgroundColor": "#ffffff"
+      },
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyD0Glaw0nD4G4TYVVdgbmvGugRNoKvcKTY"
+        }
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.adcb.citypulse"
+    },
+    "web": {
+      "favicon": "./assets/images/splash-light.png"
+    }
+  }
+}
